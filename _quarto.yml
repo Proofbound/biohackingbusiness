@@ -1,0 +1,65 @@
+bibliography: references.bib
+book:
+  author: Frank Carmona
+  chapters:
+  - index.qmd
+  - chapter-01.qmd
+  - chapter-02.qmd
+  - chapter-03.qmd
+  - chapter-04.qmd
+  - chapter-05.qmd
+  - chapter-06.qmd
+  - chapter-07.qmd
+  - chapter-08.qmd
+  - chapter-09.qmd
+  - chapter-10.qmd
+  - chapter-11.qmd
+  - chapter-12.qmd
+  - summary.qmd
+  - references.qmd
+  date: '2025-09-18'
+  downloads:
+  - pdf
+  - epub
+  search: true
+  title: 'Transform Your Biohacking Business: A Practical Hands-on Guide'
+format:
+  html:
+    page-footer: Copyright 2025 Asprey Group
+    site-url: https://proofbound.github.io/biohackingbusiness/
+    theme: cosmo
+    toc: true
+  pdf:
+    CJKmainfont: Noto Sans CJK SC
+    documentclass: scrbook
+    geometry: paperwidth=6in,paperheight=9in
+    header-includes:
+    - \raggedbottom
+    - \usepackage{ragged2e}
+    - \usepackage{scrlayer-scrpage}
+    - \usepackage{truncate}
+    - \pagestyle{scrheadings}
+    - \clearpairofpagestyles
+    - \ofoot{\pagemark}
+    - \ihead{\truncate{0.75\textwidth}{\headmark}}
+    - \automark{chapter}
+    - \automark*{section}
+    - \setkomafont{pageheadfoot}{\normalfont\small}
+    - \addtokomafont{section}{\RaggedRight}
+    - \addtokomafont{subsection}{\RaggedRight}
+    include-in-header:
+    - text: '\usepackage{xeCJK}
+
+        \setCJKmainfont{Noto Sans CJK SC}
+
+        '
+    keep-tex: true
+    mainfont: Georgia
+    papersize: Letter
+    standalone: true
+    toc: true
+    toc-depth: 2
+nocite: '@*'
+project:
+  title: 'Transform Your Biohacking Business: A Practical Hands-on Guide'
+  type: book

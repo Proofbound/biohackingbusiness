@@ -1,0 +1,75 @@
+# CC Template Configuration
+# This file defines variables used in template processing
+
+# Basic book metadata
+title: "Transform Your Biohacking Business: A Practical Hands-on Guide"
+subtitle: "Your Roadmap to the $4+ Billion Biohacking Industry"
+author: "Frank Carmona"
+date: "2025-09-18"
+
+# Summit and business information
+summit_date: "October 21-23, 2025"
+summit_location: "Omni Barton Creek Resort, Austin, Texas"
+summit_website: "https://www.businessofbiohacking.com"
+registration_url: "https://www.businessofbiohacking.com/2025/begin"
+
+# Website and publishing settings
+page_footer: "Copyright 2025 Asprey Group | Business of Biohacking Summit Oct 21-23, 2025"
+site_url: "https://proofbound.github.io/biohackingbusiness/"
+
+# Additional variables you can add:
+# description: "Book description"
+# version: "1.0.0"
+publisher: "Proofbound Trusted"
+# isbn: "978-0000000000"
+# keywords: ["keyword1", "keyword2"]
+
+# Custom variables for your templates
+# my_custom_variable: "custom value"
+
+# AI Enhancement Variables (populated by cc-template-api when available)
+enhanced_introduction: |
+  # Preface {.unnumbered}
+
+  The biohacking industry is experiencing unprecedented growth, with market projections reaching $18.6 billion by 2027. This explosive expansion represents one of the greatest entrepreneurial opportunities of our time—but only for those who understand how to position themselves correctly.
+
+  This book provides you with exclusive insights from the Business of Biohacking Summit, where industry leaders including Dave Asprey, JJ Virgin, Mike Koenigs, and other titans share the exact strategies they've used to build multi-million dollar biohacking empires.
+
+  Whether you're just starting your biohacking business journey or looking to scale your existing venture, the strategies in this book will give you a significant competitive advantage. More importantly, you'll discover how attending the October 2025 Business of Biohacking Summit can accelerate your success and connect you with the most influential people in the industry.
+
+  Your transformation starts here. Your empire awaits.
+
+  ::: {.callout-important}
+  ## About the Business of Biohacking Summit
+
+  The Business of Biohacking Summit brings together the world's leading biohacking entrepreneurs, investors, and innovators for three days of intensive learning, networking, and business development. The October 2025 summit will be held at the Omni Barton Creek Resort in Austin, Texas.
+
+  To learn more and secure your spot: <https://www.businessofbiohacking.com>
+  :::
+
+enhanced_summary: |
+  # Your Next Step: Join the Elite {.unnumbered}
+
+  You've now seen the incredible opportunities available in the $4+ billion biohacking industry. You've learned from the success stories of Dave Asprey and other industry leaders. You've discovered the proven strategies that summit attendees use to build their empires.
+
+  ## The Choice Is Yours
+
+  You can implement these strategies on your own, learning through trial and error over many years. Or you can accelerate your success by joining the exclusive community of biohacking entrepreneurs at the Business of Biohacking Summit.
+
+  ## What Awaits You at the October 2025 Summit
+
+  - **Direct access** to Dave Asprey and industry leaders
+  - **Networking opportunities** with successful biohacking entrepreneurs
+  - **Live workshops** on the latest strategies and technologies
+  - **Partnership opportunities** with potential collaborators and investors
+  - **Exclusive insights** not available anywhere else
+
+  ## Don't Wait—Your Competition Won't
+
+  The biohacking industry moves fast. The entrepreneurs who attend the summit will have a significant advantage over those who don't. They'll form the partnerships, learn the strategies, and make the connections that will define the next wave of biohacking success.
+
+  **Register now for the October 21-23, 2025 Business of Biohacking Summit at the Omni Barton Creek Resort in Austin, Texas.**
+
+  Visit: <https://www.businessofbiohacking.com/2025/begin>
+
+  Your biohacking empire starts with a single decision. Make it today.
