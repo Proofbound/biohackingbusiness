@@ -11,16 +11,12 @@ This chapter previews the SEO mastery framework that summit attendees implement 
 ### Credentials and Expertise
 
 **Background:**
-- Author of multiple SEO books including O'Reilly publications
-- 25+ years of search engine optimization experience
-- Consultant to Fortune 500 companies
-- Creator of advanced SEO frameworks and methodologies
+
+Stephan Spencer brings unmatched authority to SEO training as the author of multiple SEO books including prestigious O'Reilly publications, establishing his credibility with both technical audiences and business leaders. His 25+ years of search engine optimization experience spans the entire evolution of SEO from its early days through the current AI-powered search landscape. As a consultant to Fortune 500 companies, he has proven his strategies work at massive scale across diverse industries and competitive environments. His role as creator of advanced SEO frameworks and methodologies means summit attendees receive cutting-edge strategies rather than outdated tactics.
 
 **Why He Teaches at the Summit:**
-- Deep understanding of health and wellness search behavior
-- Expertise in E-E-A-T principles crucial for health-related content
-- Master of technical SEO and content optimization
-- Focus on sustainable, white-hat strategies that build long-term value
+
+Dave Asprey invited Stephan to present at the Business of Biohacking Summit because he possesses deep understanding of health and wellness search behavior that enables him to provide industry-specific optimization strategies. His expertise in E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) principles proves crucial for health-related content that faces Google's heightened scrutiny. As a master of both technical SEO and content optimization, he bridges the gap between complex technical implementation and business results that entrepreneurs can understand and execute. His focus on sustainable, white-hat strategies builds long-term competitive advantages rather than short-term ranking boosts that eventually result in penalties.
 
 ## The E-E-A-T Framework for Biohacking Businesses
 
@@ -373,6 +369,7 @@ Functional medicine practitioner seeking online clients
 The SEO strategies that Stephan Spencer teaches at the Business of Biohacking Summit have helped countless health and wellness businesses achieve search dominance and sustainable organic growth.
 
 When you attend the October 2025 summit, you'll:
+
 - Master the complete E-E-A-T framework for health businesses
 - Learn advanced technical and content SEO strategies
 - Receive personalized website audit and recommendations
