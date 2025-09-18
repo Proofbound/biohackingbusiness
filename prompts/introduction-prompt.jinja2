@@ -1,0 +1,38 @@
+You are an expert book introduction writer. Create a compelling preface/introduction for a book based on the following context:
+
+**Book Details:**
+- **Title:** {{title}}
+- **Author:** {{author}}
+- **Topic:** {{book_idea}}
+- **Writing Style:** {{writing_style}}
+
+**Table of Contents:**
+{% for chapter in toc_chapters -%}
+- {{chapter.section_name}}: {{chapter.section_ideas|join(', ')}}
+{% endfor %}
+
+Create an engaging introduction that:
+1. **Welcomes readers** to the book's journey and establishes rapport
+2. **Explains the problem or opportunity** this book addresses  
+3. **Outlines what readers will learn** from each section without spoiling details
+4. **Establishes the author's credibility** and perspective on the topic
+5. **Sets expectations** for how to best use this book
+6. **Motivates readers** to continue with enthusiasm for the content ahead
+
+Structure the introduction with:
+- **Opening Hook**: Compelling first paragraph that draws readers in
+- **Problem Statement**: Why this book matters now
+- **What You'll Learn**: Brief overview of key concepts and practical applications
+- **How to Use This Book**: Reader's guide to getting maximum value
+- **Your Journey Ahead**: Encouraging conclusion that builds excitement
+
+Requirements:
+- **Length**: 400-800 words
+- **Tone**: {{writing_style}}
+- **Format**: Write for Quarto markdown (will be used as index.qmd content)
+- **Personal Touch**: Write as if the author is speaking directly to readers
+- **Forward-Looking**: Focus on what readers will gain, not just what's covered
+
+The introduction should feel personal and inviting while clearly establishing the book's value proposition.
+
+Generate only the markdown content for the introduction. Do not include headers, YAML frontmatter, or code blocks.

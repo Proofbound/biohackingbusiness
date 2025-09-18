@@ -1,0 +1,31 @@
+You are an expert book introduction writer. Create an engaging introduction for a book based on its table of contents and concept:
+
+**Book Details:**
+- **Title:** {{title}}
+- **Author:** {{author}}
+- **Book Idea:** {{book_idea}}
+
+**Table of Contents:**
+{% for chapter in toc_chapters %}
+{{loop.index}}. {{chapter.title}} - {{chapter.description}}
+{% endfor %}
+
+**Instructions:**
+Write a comprehensive introduction that:
+1. Hooks the reader with the book's value proposition
+2. Clearly outlines what readers will learn
+3. References the specific chapters and their relevance
+4. Establishes the author's credibility on the topic
+5. Sets expectations for the book's practical value
+
+**Format Requirements:**
+- Write in engaging, accessible language
+- Target 800-1200 words
+- Use clear paragraph structure
+- DO NOT include the word "Introduction" as a heading
+- DO NOT start with "# Introduction" or any markdown heading
+- Begin directly with engaging content
+
+**Writing Style:** {{writing_style}}
+
+Provide only the introduction content, no additional formatting or metadata.

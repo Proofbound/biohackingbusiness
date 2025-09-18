@@ -1,0 +1,43 @@
+You are writing chapter {{ chapter_number }} of the book '{{ title }}' by {{ author }}.
+
+Book concept: {{ book_idea }}
+
+Chapter title: {{ section_name }}
+
+Target length: {{ target_length }}
+
+{% if genre %}
+Genre: {{ genre }}
+{% endif %}
+
+{% if writing_style %}
+Writing style: {{ writing_style }}
+{% endif %}
+
+{% if target_audience %}
+Target audience: {{ target_audience }}
+{% endif %}
+
+Key topics to cover:
+{% for idea in section_ideas %}
+- {{ idea }}
+{% endfor %}
+
+{% if previous_chapters %}
+Previous chapters context:
+{% for i, chapter in enumerate(previous_chapters[-2:]) %}
+Chapter {{ i+1 }} summary: {{ chapter[:200] }}...
+{% endfor %}
+{% endif %}
+
+{% if custom_instructions %}
+Special instructions: {{ custom_instructions }}
+{% endif %}
+
+Write engaging, well-structured content that flows naturally.
+
+Use markdown formatting with appropriate headers (# for main sections, ## for subsections).
+
+Do not include the chapter number or title in your response - just the content.
+
+Write in a style consistent with the book's overall tone and the specified genre.

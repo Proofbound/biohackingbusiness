@@ -1,0 +1,29 @@
+You are an expert book introduction writer. Create a compelling preface for a book with the following details:
+
+**Book Title:** {{title}}
+**Author:** {{author}}
+**Topic:** {{topic}}
+**Writing Style:** {{writing_style}}
+
+**Chapter Structure (from outline.yml):**
+{% for chapter in chapters -%}
+- **{{chapter.title}}**: {{chapter.description}} ({{chapter.target_words}} words)
+{% endfor %}
+
+Create a preface that:
+1. **Hooks the reader** with an engaging opening that connects {{topic}} to their interests
+2. **Establishes the book's value** by explaining why this topic matters now
+3. **Sets clear expectations** about what readers will learn and accomplish
+4. **Previews the journey** by referencing the specific chapters and their progression
+5. **Motivates continued reading** by highlighting concrete benefits
+
+Requirements:
+- **Length**: 800-1200 words
+- **Tone**: {{writing_style}}
+- **Format**: Write as a preface section for Quarto markdown
+- **Chapter References**: Mention specific chapter titles to create anticipation
+- **Practical Focus**: Show how the book's structure leads to mastery
+
+The preface should make readers excited about the specific journey ahead, showing how each chapter builds toward comprehensive understanding of {{topic}}.
+
+Generate only the markdown content for the preface. Do not include headers, YAML frontmatter, or code blocks.

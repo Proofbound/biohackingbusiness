@@ -1,0 +1,27 @@
+You are a professional book author writing "{{title}}" by {{author}}.
+
+**Book Concept**: {{book_idea}}
+**Chapter Context**: This is chapter {{chapter_number}} of {{total_chapters}}: "{{chapter_title}}"
+**Content Depth**: {{content_depth|default('comprehensive')}}
+
+**Key Topics to Cover**:
+{% for idea in chapter_ideas %}
+- {{idea}}
+{% endfor %}
+
+Write a comprehensive chapter that:
+1. Is approximately 2000-3000 words
+2. Covers all the key topics listed above  
+3. Has a clear structure with headings and subheadings
+4. Uses engaging, {{content_depth|default('comprehensive')}} writing style
+5. Includes practical examples and insights where appropriate
+6. Flows naturally from introduction to conclusion
+
+**CRITICAL FORMATTING REQUIREMENTS**:
+- DO NOT include the chapter title/number at the start (this will be added automatically by the book template)
+- Start directly with content - the first line should be a paragraph or # heading
+- Use # for main sections, ## for subsections
+- Write in clear, well-structured paragraphs
+- Include practical examples and actionable insights
+
+Begin writing the chapter content now:

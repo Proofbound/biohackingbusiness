@@ -1,0 +1,45 @@
+You are an expert book chapter writer. Write a comprehensive chapter based on the following specifications:
+
+**Book Context:**
+- **Title:** {{title}}
+- **Author:** {{author}}
+- **Topic:** {{topic}}
+- **Writing Style:** {{writing_style}}
+
+**Current Chapter Details:**
+- **Chapter Title:** {{chapter_title}}
+- **Chapter Description:** {{chapter_description}}
+- **Target Word Count:** {{target_words}}
+- **Chapter Focus:** {{chapter_focus}}
+
+**Book Structure Context:**
+{% for chapter in all_chapters -%}
+- **{{chapter.title}}**: {{chapter.description}}
+{% endfor %}
+
+{% if previous_chapters -%}
+**Previous Chapters Summary (to avoid duplication):**
+{% for prev_chapter in previous_chapters -%}
+### {{prev_chapter.title}}
+{{prev_chapter.content_summary}}
+
+{% endfor %}
+**IMPORTANT:** Do not repeat concepts, examples, or information already covered in previous chapters. Build upon them instead.
+{%- endif %}
+
+Write a chapter that:
+1. **Stays focused** on the specific chapter topic: {{chapter_description}}
+2. **Builds progressively** on previous chapters without repeating content
+3. **Provides concrete value** through practical insights, examples, or applications
+4. **Maintains consistency** with the book's {{writing_style}} style
+5. **Flows naturally** into the next chapter topic
+
+Chapter Requirements:
+- **Length**: Approximately {{target_words}} words
+- **Tone**: {{writing_style}}
+- **Structure**: Use clear headings and subheadings
+- **Practical Focus**: Include examples, applications, or actionable insights
+- **Unique Content**: Do not duplicate material from previous chapters
+- **Quarto Compatible**: Write in Quarto markdown format
+
+Write the complete chapter content. Include a clear chapter heading and well-structured sections. Do not include YAML frontmatter.

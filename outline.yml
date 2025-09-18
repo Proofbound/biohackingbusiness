@@ -1,125 +1,23 @@
 book:
   title: "Transform Your Biohacking Business: A Practical Hands-on Guide"
-  description: "Your roadmap to the $4+ billion biohacking industry opportunity. Discover proven strategies from Dave Asprey and industry leaders at the Business of Biohacking Summit, plus how to position yourself for the explosive growth coming in 2025 and beyond."
+  description: ""
   target_length: 40000
 
 chapters:
   - id: "chapter-01"
-    title: "The $4+ Billion Biohacking Opportunity: Why Now Is Your Time"
-    description: "Overview of the massive and rapidly growing biohacking industry, market size, key trends, and why entrepreneurs who enter now have unprecedented opportunity for success."
+    title: "Chapter 1"
+    description: "Introduction to the topic"
     target_words: 3500
     status: "pending"
     prompt_context:
-      focus: "industry overview, market opportunity, growth trends, timing"
-      tone: "exciting and opportunity-focused, data-driven"
-      key_topics: "market size, growth projections, consumer trends, technology enablers, first-mover advantages"
-
+      focus: "foundational concepts"
+      tone: ""
+  
   - id: "chapter-02"
-    title: "Dave Asprey: The Blueprint for Biohacking Business Success"
-    description: "Deep dive into Dave Asprey's journey from struggling tech executive to building the Bulletproof empire and becoming the godfather of biohacking business."
+    title: "Chapter 2" 
+    description: "Building on the foundation"
     target_words: 4000
     status: "pending"
     prompt_context:
-      focus: "Dave Asprey success story, business journey, credibility building"
-      tone: "inspiring and aspirational, success-focused"
-      key_topics: "Bulletproof journey, business philosophy, multiple ventures, thought leadership, summit creation"
-
-  - id: "chapter-03"
-    title: "The Business of Biohacking Summit: Where Industry Leaders Gather"
-    description: "The purpose, history, and incredible track record of the Business of Biohacking Summit, including success stories from past attendees and the exclusive nature of this gathering."
-    target_words: 3800
-    status: "pending"
-    prompt_context:
-      focus: "summit purpose, past successes, exclusivity, community value"
-      tone: "exclusive yet accessible, community-focused"
-      key_topics: "summit history, past speakers, attendee success stories, networking value, exclusive access"
-
-  - id: "chapter-04"
-    title: "Brand Identity Mastery: What You'll Learn from Influex"
-    description: "Inside look at Dmitriy Kozlov & Carla Sampson's brand design mastery taught at the summit, including the 12 brand archetypes and how to create an iconic presence that commands premium pricing."
-    target_words: 3600
-    status: "pending"
-    prompt_context:
-      focus: "summit content example, brand strategy learnings, attendee value"
-      tone: "educational preview, summit-focused"
-      key_topics: "Influex frameworks, brand archetypes, client intake process, summit learning value"
-
-  - id: "chapter-05"
-    title: "The Book Publishing Blueprint: JJ Virgin's Summit Masterclass"
-    description: "Exclusive insights from JJ Virgin's summit presentation on book publishing for authority, including the 10-chapter rule, title testing, and launch strategies that summit attendees use to build their empires."
-    target_words: 3800
-    status: "pending"
-    prompt_context:
-      focus: "summit content showcase, book publishing strategy, exclusive access"
-      tone: "exclusive preview, value demonstration"
-      key_topics: "JJ Virgin's methods, 10-chapter rule, summit exclusive content, attendee success stories"
-
-  - id: "chapter-06"
-    title: "AI Business Acceleration: Mike Koenigs' Summit Revelations"
-    description: "The cutting-edge AI strategies Mike Koenigs shared at the summit, showing attendees how to automate content creation, scale social media, and accelerate business growth using AI tools."
-    target_words: 3700
-    status: "pending"
-    prompt_context:
-      focus: "AI summit content, technology advantage, attendee benefits"
-      tone: "tech-forward, summit value focused"
-      key_topics: "Mike Koenigs AI tools, summit demonstrations, practical applications, competitive advantage"
-
-  - id: "chapter-07"
-    title: "Sales Mastery: Amanda Holmes' Ultimate Sales Machine"
-    description: "How Amanda Holmes transformed businesses at the summit using her father's legendary Ultimate Sales Machine framework, including the stadium pitch methodology that attendees use to double their sales."
-    target_words: 3500
-    status: "pending"
-    prompt_context:
-      focus: "sales system showcase, summit learning outcomes, proven results"
-      tone: "results-oriented, summit success stories"
-      key_topics: "Amanda Holmes framework, summit pitch contest, sales doubling results, attendee transformations"
-
-  - id: "chapter-08"
-    title: "SEO Domination: Stephan Spencer's Summit Secrets"
-    description: "The advanced SEO and digital marketing strategies Stephan Spencer revealed to summit attendees, including E-E-A-T optimization and organic traffic mastery that participants use to dominate their markets."
-    target_words: 3600
-    status: "pending"
-    prompt_context:
-      focus: "SEO summit content, digital marketing mastery, exclusive techniques"
-      tone: "technical mastery, competitive advantage focus"
-      key_topics: "Stephan Spencer techniques, E-E-A-T principles, summit exclusive strategies, attendee results"
-
-  - id: "chapter-09"
-    title: "Partnership Power: Jay Abraham's Exponential Growth Secrets"
-    description: "The partnership strategies Jay Abraham shared at the summit for leveraging other organizations' power, creating win-win scenarios that summit attendees use for explosive business growth."
-    target_words: 3400
-    status: "pending"
-    prompt_context:
-      focus: "partnership strategies, exponential growth methods, summit value"
-      tone: "strategic visionary, growth-focused"
-      key_topics: "Jay Abraham methods, power partnering, summit networking opportunities, exponential results"
-
-  - id: "chapter-10"
-    title: "Leadership Excellence: Dave Asprey's Management Philosophy"
-    description: "The advanced leadership strategies Dave Asprey teaches at the summit, including the 4-category employee system and scaling principles that help attendees build world-class organizations."
-    target_words: 3500
-    status: "pending"
-    prompt_context:
-      focus: "leadership mastery, Dave Asprey wisdom, summit teachings"
-      tone: "authoritative leadership, summit learning value"
-      key_topics: "4 employee categories, leadership principles, summit management training, scaling success"
-
-  - id: "chapter-11"
-    title: "The 2025 Biohacking Mega-Trends: What's Coming Next"
-    description: "The explosive trends and opportunities emerging in 2025 that summit attendees will be positioned to capitalize on, from AI-health integration to longevity technologies and beyond."
-    target_words: 3800
-    status: "pending"
-    prompt_context:
-      focus: "future opportunities, 2025 trends, summit positioning advantage"
-      tone: "futuristic and opportunity-rich, urgent timing"
-      key_topics: "2025 trends, emerging technologies, market opportunities, first-mover advantages"
-
-  - id: "chapter-12"
-    title: "Your Invitation to Transform: Join the Oct 2025 Summit"
-    description: "The compelling case for attending the October 2025 Business of Biohacking Summit, including exclusive access, networking opportunities, and the transformation that awaits serious biohacking entrepreneurs."
-    target_words: 3200
-    status: "pending"
-    prompt_context:
-      focus: "summit invitation, transformation promise, call to action"
-      tone: "compelling invitation, urgent opportunity, exclusive access"
-      key_topics: "Oct 2025 summit details, exclusive access, networking value, transformation promise, registration urgency"
+      focus: "practical applications"
+      tone: ""

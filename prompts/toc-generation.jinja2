@@ -1,0 +1,38 @@
+You are an expert book outline generator. Create a table of contents for "{{title}}" by {{author}}.
+
+**Book Concept**: {{book_idea}}
+**Writing Style**: {{writing_style|default('clear and engaging')}}
+**Target Audience**: General readers interested in the topic
+
+Generate a structured table of contents with 4-8 chapters that:
+1. Starts with an engaging introduction  
+2. Builds knowledge progressively
+3. Includes practical applications where relevant
+4. Ends with a compelling conclusion
+
+For each section, provide:
+- A clear, engaging section title
+- 8-10 key ideas/topics that the section should cover
+- Estimated page range (5-20 pages per section)
+
+Return the response as a JSON array in this exact format:
+```json
+[
+  {
+    "section_name": "Introduction: Your Engaging Title Here",
+    "section_ideas": [
+      "First key concept to cover",
+      "Second important topic",
+      "Third essential point",
+      "Fourth relevant idea",
+      "Fifth supporting concept",
+      "Sixth practical application",
+      "Seventh foundational element",
+      "Eighth concluding thought"
+    ],
+    "estimated_pages": "8-12"
+  }
+]
+```
+
+IMPORTANT: Return ONLY the JSON array, no additional text or markdown formatting. Each section should have exactly 8-10 section_ideas for comprehensive coverage.

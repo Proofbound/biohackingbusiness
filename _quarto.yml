@@ -23,6 +23,7 @@ book:
   - epub
   search: true
   title: 'Transform Your Biohacking Business: A Practical Hands-on Guide'
+  cover-image: "cover.png"
 format:
   html:
     page-footer: Copyright 2025 Asprey Group
@@ -63,3 +64,4 @@ nocite: '@*'
 project:
   title: 'Transform Your Biohacking Business: A Practical Hands-on Guide'
   type: book
+  output-dir: docs

@@ -1,0 +1,38 @@
+You are an expert book conclusion writer. Create a compelling summary/conclusion for a book based on its actual content:
+
+**Book Details:**
+- **Title:** {{title}}
+- **Author:** {{author}}
+- **Topic:** {{topic}}
+- **Writing Style:** {{writing_style}}
+
+**Complete Book Content:**
+{% for chapter in chapters -%}
+## {{chapter.title}}
+{{chapter.content}}
+
+{% endfor %}
+
+Create a comprehensive summary that:
+1. **Synthesizes key insights** from all chapters into unified takeaways
+2. **Highlights practical applications** readers can implement immediately
+3. **Reinforces the main thesis** established throughout the book
+4. **Provides clear next steps** for continued learning and growth
+5. **Ends with inspiration** that motivates readers to take action
+
+Structure the summary with:
+- **Key Takeaways**: 3-5 main insights from the book
+- **Practical Applications**: Specific ways readers can use what they learned
+- **Next Steps**: Concrete actions or further learning paths
+- **Final Thought**: Inspiring conclusion that ties back to the opening
+
+Requirements:
+- **Length**: 600-1000 words
+- **Tone**: {{writing_style}}
+- **Format**: Write for Quarto markdown
+- **Content-Based**: Reference specific concepts, examples, and insights from the actual chapters
+- **Actionable**: Focus on what readers should do with this knowledge
+
+The summary should feel like a natural conclusion to the specific content that was written, not a generic ending.
+
+Generate only the markdown content for the summary. Do not include headers, YAML frontmatter, or code blocks.
